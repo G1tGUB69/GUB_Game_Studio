@@ -8,6 +8,31 @@ existing project on the older config files.
 
 ---
 
+## [Unreleased]
+
+**Vendored skill packs added since 1.3.0.** None of these change the studio
+skills or agents; they sit beside them.
+
+- **Blender asset pipeline** — 28 `blender-*` skills (Blender 5.2 LTS+, MIT).
+  Start with `blender-core`; see `.claude/docs/blender-pipeline.md`.
+- **Impeccable UI design** — the `impeccable` skill (v0.1.31) and 5
+  `impeccable-*` agents (Apache-2.0, `docs/third-party/impeccable/`). Its
+  automatic design-check hooks are not installed; run it on demand.
+- **Diagram Design** — the `diagram-design` skill (v2.6) and 7 slash commands
+  in `.claude/commands/` (MIT, `docs/third-party/diagram-design/`).
+- **`game-art` and `game-design`** — short community reference skills.
+
+Agents: 54 (49 studio + 5 `impeccable-*`). Skill folders: 110 (75 studio, 3 old
+names, 32 vendored). The vendored skills and agents are not in
+`studio-tests/catalog.yaml`; they are tested upstream.
+
+**Line endings.** The vendored diagram-design and impeccable files, and a few
+root docs, were recommitted with CRLF line endings; content is unchanged. The
+`impeccable` launcher strips CR when it reads `VERSION` and
+`engine-checksums.txt`, so this does not affect it.
+
+---
+
 ## [1.3.0] — 2026-11-09
 
 **"Make me a game" is the main road: `/prototype` asks a few questions, writes a

@@ -218,10 +218,13 @@ CLAUDE.md                           # Master configuration
 project.yaml                        # Project settings: engine, modes, goal
 .claude/
   settings.json                     # Hooks, permissions, safety rules
-  agents/                           # 49 agent definitions (markdown + YAML frontmatter)
+  agents/                           # 54 agent definitions (markdown + YAML frontmatter):
+                                    #   49 studio agents + 5 impeccable-* design agents
   skills/                           # 75 skills, plus three old names (a subdirectory each)
                                     #   and 28 blender-* skills (see docs/blender-pipeline.md)
                                     #   and diagram-design (vendored, MIT)
+                                    #   and impeccable (vendored, Apache-2.0)
+                                    #   and game-art, game-design (community reference skills)
   commands/                         # 7 diagram-design slash commands (import/export/doctor/profile)
   hooks/                            # 18 scripts (bash) — 15 event hooks, two helpers they
                                     #   source (yaml-helper.sh, update-check.sh), and one
@@ -330,8 +333,9 @@ nine stories or features).
 
 | Category | Count | Description |
 |----------|-------|-------------|
-| **Agents** | 49 | Specialized subagents across design, programming, art, audio, narrative, QA, and production |
+| **Agents** | 49 + 5 | Specialized subagents across design, programming, art, audio, narrative, QA, and production, plus 5 vendored `impeccable-*` UI design agents |
 | **Skills** | 75 | Slash commands for every workflow phase (`/prototype`, `/start`, `/design-system`, `/create-epics`, `/create-stories`, `/dev-story`, `/story-done`, etc.) |
+| **Vendored skills** | 32 | 28 `blender-*` asset skills, `diagram-design`, `impeccable`, and the `game-art` / `game-design` reference skills |
 | **Hooks** | 15 | Automated validation on commits, pushes, asset changes, design-doc reads, writes and registries, session lifecycle, agent audit trail, and gap detection |
 | **Rules** | 14 | Path-scoped coding standards enforced when editing gameplay, engine, AI, UI, network code, scene and asset files, and more |
 | **Templates** | 62 | Document templates for GDDs, UX specs, ADRs, sprint plans, HUD design, accessibility, and more |
@@ -384,7 +388,12 @@ are listed separately in `.claude/docs/blender-pipeline.md`.
 The `diagram-design` skill (vendored from Diagram Design, MIT) adds editorial
 HTML/SVG diagrams and its commands `/import-mermaid` `/import-drawio`
 `/import-excalidraw` `/import-plantuml` `/export-diagram` `/diagram-doctor`
-`/diagram-profile` (see `docs/third-party/diagram-design/NOTICE.md`):
+`/diagram-profile` (see `docs/third-party/diagram-design/NOTICE.md`).
+The `impeccable` skill and its 5 `impeccable-*` agents (vendored from Impeccable,
+Apache-2.0, see `docs/third-party/impeccable/`) design, critique, audit and polish
+frontend UI — menus, HUDs, web game shells; run it on demand with `/impeccable`.
+`game-art` and `game-design` are short community reference skills on art and
+design principles. The studio skills:
 
 **Make a Game**
 `/prototype` `/cut`
