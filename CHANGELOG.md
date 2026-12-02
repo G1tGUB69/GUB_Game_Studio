@@ -28,9 +28,18 @@ skills or agents; they sit beside them.
   read and write UTF-8 and print their bar glyphs on Windows consoles, check
   that each series has one value per axis, and clamp scores to the scale;
   `caillois_radar.py` says it needs `matplotlib` instead of crashing.
+- **More play-theory lenses**, built on the same pattern — `playertheo-dgd1`
+  (Bateman's DGD1: Conqueror, Manager, Wanderer, Participant, with a
+  Hardcore–Casual slider), `playertheo-sdt` (Self-Determination Theory and
+  PENS: Competence, Autonomy, Relatedness, Presence, Intuitive Controls, with
+  need frustration overlaid dashed on need satisfaction) and
+  `playertheo-quanticfoundry` (Quantic Foundry's 12 motivations in cluster
+  order, with arcs naming the six pairs). Their shared `radar.py` adds optional
+  `groups` (cluster arcs), `sliders` (bipolar scales) and dashed series to the
+  Lazzaro/LeBlanc script, still with no dependencies.
 
-Agents: 54 (49 studio + 5 `impeccable-*`). Skill folders: 113 (75 studio, 3 old
-names, 35 vendored). The vendored skills and agents are not in
+Agents: 54 (49 studio + 5 `impeccable-*`). Skill folders: 116 (75 studio, 3 old
+names, 38 vendored). The vendored skills and agents are not in
 `studio-tests/catalog.yaml`; they are tested upstream.
 
 **Line endings.** The vendored diagram-design and impeccable files, and a few

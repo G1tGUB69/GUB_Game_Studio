@@ -225,7 +225,8 @@ project.yaml                        # Project settings: engine, modes, goal
                                     #   and diagram-design (vendored, MIT)
                                     #   and impeccable (vendored, Apache-2.0)
                                     #   and game-art, game-design (community reference skills)
-                                    #   and playertheo-caillois/-lazzaro/-leblanc (play-theory lenses)
+                                    #   and playertheo-caillois/-lazzaro/-leblanc/-dgd1/-sdt/
+                                    #   -quanticfoundry (play-theory lenses)
   commands/                         # 7 diagram-design slash commands (import/export/doctor/profile)
   hooks/                            # 18 scripts (bash) — 15 event hooks, two helpers they
                                     #   source (yaml-helper.sh, update-check.sh), and one
@@ -336,7 +337,7 @@ nine stories or features).
 |----------|-------|-------------|
 | **Agents** | 49 + 5 | Specialized subagents across design, programming, art, audio, narrative, QA, and production, plus 5 vendored `impeccable-*` UI design agents |
 | **Skills** | 75 | Slash commands for every workflow phase (`/prototype`, `/start`, `/design-system`, `/create-epics`, `/create-stories`, `/dev-story`, `/story-done`, etc.) |
-| **Vendored skills** | 35 | 28 `blender-*` asset skills, `diagram-design`, `impeccable`, the `game-art` / `game-design` reference skills, and 3 `playertheo-*` play-theory lenses |
+| **Vendored skills** | 38 | 28 `blender-*` asset skills, `diagram-design`, `impeccable`, the `game-art` / `game-design` reference skills, and 6 `playertheo-*` play-theory lenses |
 | **Hooks** | 15 | Automated validation on commits, pushes, asset changes, design-doc reads, writes and registries, session lifecycle, agent audit trail, and gap detection |
 | **Rules** | 14 | Path-scoped coding standards enforced when editing gameplay, engine, AI, UI, network code, scene and asset files, and more |
 | **Templates** | 62 | Document templates for GDDs, UX specs, ADRs, sprint plans, HUD design, accessibility, and more |
@@ -395,10 +396,14 @@ Apache-2.0, see `docs/third-party/impeccable/`) design, critique, audit and poli
 frontend UI — menus, HUDs, web game shells; run it on demand with `/impeccable`.
 `game-art` and `game-design` are short community reference skills on art and
 design principles.
-The three `playertheo-*` skills analyse a game, mode or design doc through one
+The six `playertheo-*` skills analyse a game, mode or design doc through one
 play theory each and draw a radar profile: `/playertheo-caillois` (agôn, alea,
-mimicry, ilinx; paidia–ludus), `/playertheo-lazzaro` (Four Keys to Fun) and
-`/playertheo-leblanc` (MDA and the eight aesthetics). The studio skills:
+mimicry, ilinx; paidia–ludus), `/playertheo-lazzaro` (Four Keys to Fun),
+`/playertheo-leblanc` (MDA and the eight aesthetics), `/playertheo-dgd1`
+(Bateman's four play styles plus a Hardcore–Casual slider), `/playertheo-sdt`
+(Self-Determination Theory and PENS: need satisfaction against need
+frustration) and `/playertheo-quanticfoundry` (the 12 motivations of Quantic
+Foundry's Gamer Motivation Model, with cluster arcs). The studio skills:
 
 **Make a Game**
 `/prototype` `/cut`

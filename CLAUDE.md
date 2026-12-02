@@ -50,12 +50,16 @@ Its first run asks to set a style guide; keep that in line with the art bible.
 
 ## Play-Theory Lenses
 
-Three `playertheo-*` skills in `.claude/skills/` analyse a game, mode, concept
+Six `playertheo-*` skills in `.claude/skills/` analyse a game, mode, concept
 or GDD through one play theory and draw a radar profile:
 `/playertheo-caillois` (agôn, alea, mimicry, ilinx; paidia–ludus),
-`/playertheo-lazzaro` (Four Keys to Fun) and `/playertheo-leblanc` (MDA, eight
-aesthetics). Use them in brainstorm, design review and playtest analysis.
-`caillois_radar.py` needs `matplotlib`; the other two scripts need nothing.
+`/playertheo-lazzaro` (Four Keys to Fun), `/playertheo-leblanc` (MDA, eight
+aesthetics), `/playertheo-dgd1` (Bateman's Conqueror, Manager, Wanderer,
+Participant; Hardcore–Casual slider), `/playertheo-sdt` (Self-Determination
+Theory / PENS; need satisfaction vs frustration) and
+`/playertheo-quanticfoundry` (Yee's 12 gamer motivations, 3 clusters). Use them
+in brainstorm, design review and playtest analysis. `caillois_radar.py` needs
+`matplotlib`; the other scripts need nothing.
 
 ## Engine Version Reference
 
