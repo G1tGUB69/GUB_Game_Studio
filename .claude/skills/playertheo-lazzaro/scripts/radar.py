@@ -26,7 +26,7 @@ PALETTE = ["#2E7D6B", "#C2571A", "#3B5BA9", "#9C3D7A", "#7A6A1F"]
 
 
 def load_spec(path):
-    with open(path, encoding="utf-8") as f:
+    with open(path, encoding="utf-8-sig") as f:
         spec = json.load(f)
     n = len(spec["axes"])
     if n < 3:

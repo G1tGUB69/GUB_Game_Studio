@@ -32,7 +32,7 @@ def parse(argv):
     if argv[2] == "--json":
         if len(argv) < 4:
             sys.exit("--json needs a file path")
-        with open(argv[3], encoding="utf-8") as f:
+        with open(argv[3], encoding="utf-8-sig") as f:
             data = json.load(f)
         for name, s in data.items():
             games[name] = [float(s.get(k, 0)) for k in KEYS]
