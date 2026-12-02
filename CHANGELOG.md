@@ -21,9 +21,16 @@ skills or agents; they sit beside them.
 - **Diagram Design** — the `diagram-design` skill (v2.6) and 7 slash commands
   in `.claude/commands/` (MIT, `docs/third-party/diagram-design/`).
 - **`game-art` and `game-design`** — short community reference skills.
+- **Play-theory lenses** — `playertheo-caillois` (Caillois: agôn, alea,
+  mimicry, ilinx, paidia–ludus), `playertheo-lazzaro` (Four Keys to Fun) and
+  `playertheo-leblanc` (MDA, eight aesthetics). Each analyses a game, mode or
+  design doc and draws a radar profile. Fixed on import: the radar scripts now
+  read and write UTF-8 and print their bar glyphs on Windows consoles, check
+  that each series has one value per axis, and clamp scores to the scale;
+  `caillois_radar.py` says it needs `matplotlib` instead of crashing.
 
-Agents: 54 (49 studio + 5 `impeccable-*`). Skill folders: 110 (75 studio, 3 old
-names, 32 vendored). The vendored skills and agents are not in
+Agents: 54 (49 studio + 5 `impeccable-*`). Skill folders: 113 (75 studio, 3 old
+names, 35 vendored). The vendored skills and agents are not in
 `studio-tests/catalog.yaml`; they are tested upstream.
 
 **Line endings.** The vendored diagram-design and impeccable files, and a few
