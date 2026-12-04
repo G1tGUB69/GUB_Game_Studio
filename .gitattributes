@@ -8,6 +8,13 @@
 # tolerates CRLF; mawk and BWK awk may not, so they are checked out LF too.
 *.awk text eol=lf
 
+# The vendored Impeccable launchers (mirrors upstream's .gitattributes). The
+# extensionless `scripts/impeccable` is a #!/bin/sh script the skill executes
+# directly: a CRLF checkout turns its shebang into `/bin/sh\r` and every verb
+# fails. `impeccable.cmd` is a Windows batch file and must stay CRLF.
+**/scripts/impeccable text eol=lf
+*.cmd text eol=crlf
+
 # .worktreeinclude is a pattern list Claude Code reads when it creates a
 # worktree. A CRLF checkout would end every pattern in \r, and a parser that
 # does not strip it matches nothing, so the local config is silently not copied.

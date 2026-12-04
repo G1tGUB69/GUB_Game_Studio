@@ -15,9 +15,17 @@ skills or agents; they sit beside them.
 
 - **Blender asset pipeline** — 28 `blender-*` skills (Blender 5.2 LTS+, MIT).
   Start with `blender-core`; see `.claude/docs/blender-pipeline.md`.
-- **Impeccable UI design** — the `impeccable` skill (v0.1.31) and 5
-  `impeccable-*` agents (Apache-2.0, `docs/third-party/impeccable/`). Its
+- **Impeccable UI design** — the `impeccable` skill (v4.13.1, engine 0.1.35)
+  and 5 `impeccable-*` agents (Apache-2.0, `docs/third-party/impeccable/`). Its
   automatic design-check hooks are not installed; run it on demand.
+  Updated from engine 0.1.31: `critique` now lists every finding with an ID and
+  severity and compares with the last saved run; `audit` and `critique` pass
+  their score metadata in a file (`--meta`) rather than an environment
+  variable; `foundations` also asks npm about dependencies and checks the
+  deployed site (HTTPS, headers, email DNS, `security.txt`); `init` opens by
+  asking you to run `npx impeccable login` when you are not signed in; Windows
+  launcher fixes. `.gitattributes` now keeps `scripts/impeccable` LF and
+  `*.cmd` CRLF (as upstream does), and the launcher is committed executable.
 - **Diagram Design** — the `diagram-design` skill (v2.6) and 7 slash commands
   in `.claude/commands/` (MIT, `docs/third-party/diagram-design/`).
 - **`game-art` and `game-design`** — short community reference skills.
