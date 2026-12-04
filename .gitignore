@@ -174,5 +174,9 @@ $RECYCLE.BIN/
 /reports/
 /test-results/
 
-# Godot editor cache
-.godot/
+# Scratch output from ad-hoc checks (e.g. a radar-script test run). Anchored to
+# the root so a .tmp-* name deeper in the tree is not swept up.
+/.tmp-*/
+
+# Personal reference documents kept beside the repo, not in it.
+/game-jobs-france.pdf
